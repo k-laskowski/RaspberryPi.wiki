@@ -7,7 +7,7 @@ Some content here
 ## Install and configure OpenVPN client
 Some content here
 
-## Configure Raspberry Pi as routed access point
+## Configure RPi as routed access point
 Some content here
 
 ### Install AP and management software
