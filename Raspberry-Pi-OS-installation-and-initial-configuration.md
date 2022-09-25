@@ -1,8 +1,8 @@
 ## Requirements
 Some content here
 
-## RPi OS image
+## Deploy Raspberry Pi OS image
 Same content here
 
-## Initial configuration
+## Perform initial configuration
 Same content here
