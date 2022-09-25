@@ -1,3 +1,3 @@
-### [Home](https://github.com/k-laskowski/RaspberryPi/wiki)
-### [Raspberry Pi OS installation and initial configuration](https://github.com/k-laskowski/RaspberryPi/wiki/Raspberry-Pi-OS-installation-and-initial-configuration)
-### [Raspberry Pi as wireless router with LTE modem uplink and VPN link to datacenter](https://github.com/k-laskowski/RaspberryPi/wiki/Raspberry-Pi-as-wireless-router-with-LTE-modem-uplink-and-VPN-link-to-datacenter)
+#### [Home](https://github.com/k-laskowski/RaspberryPi/wiki)
+#### [Raspberry Pi OS installation and initial configuration](https://github.com/k-laskowski/RaspberryPi/wiki/Raspberry-Pi-OS-installation-and-initial-configuration)
+#### [Raspberry Pi as wireless router with LTE modem uplink and VPN link to datacenter](https://github.com/k-laskowski/RaspberryPi/wiki/Raspberry-Pi-as-wireless-router-with-LTE-modem-uplink-and-VPN-link-to-datacenter)
