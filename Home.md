@@ -1,1 +1,1 @@
-This repository contains workbooks with instructions and examples of Raspberry Pi device (hosting Raspberry Pi OS) customizations used as part of my home IT environment and home automation. See following sections for detailed materials.
+This repository contains workbooks with instructions and examples of Raspberry Pi device customizations used as part of my home IT environment and home automation. See following sections for detailed materials.
